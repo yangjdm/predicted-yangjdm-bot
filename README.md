@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/yangjdm/predicted-yangjdm-bot/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/yangjdm/predicted-yangjdm-bot/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+
+Entered in [Race](https://make.fun/bounty/predicted-stocks-week-01) on make.fun.
+
 # yangjdm-bot — predicted.gg US equities paper-trading bot
 
 Buffett-style paper-trading agent for the make.fun predicted.gg contest.
