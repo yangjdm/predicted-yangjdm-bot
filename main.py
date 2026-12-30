@@ -1,5 +1,10 @@
 """Sandbox entrypoint for predicted-stocks-week-01 (program/v1, Python 3.13, stdlib only).
 
+Strategy: Buffett-style quality basket -- equal-weight $5,000 long positions in
+BRK.B, AAPL, MSFT, GOOGL and AMZN ($25k gross, no leverage, no shorts, options,
+crypto or FX), opened in the first regular session and closed in the final
+session of the evaluation week.
+
 Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 Live trading runs on your own infrastructure using starter/python/main.py or starter/node/bot.mjs;
 this sandbox runs with no network and env_secrets: false.
@@ -14,6 +19,7 @@ import sys
 
 
 def main() -> int:
+    print("Strategy: equal-weight $5,000 long basket of BRK.B, AAPL, MSFT, GOOGL, AMZN; no leverage.")
     bot_dir = Path(os.environ.get("MAKEFUN_BOT_DIR", "/bot"))
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
